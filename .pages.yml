@@ -144,8 +144,6 @@ content:
           - name: cover
             type: image
 
-          - name: file
-            type: file
-settings:
+          settings:
   content:
     merge: true
