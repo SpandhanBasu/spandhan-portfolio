@@ -1,0 +1,1015 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Academic portfolio of Spandhan Basu, Civil Engineering undergraduate interested in GIS, Remote Sensing and Research.">
+
+<title>Spandhan Basu | Academic Portfolio</title>
+
+<style>
+
+:root {
+
+  --bg: #f5f4ec;
+
+  --card: #ffffff;
+
+  --green: #245c45;
+
+  --dark: #193b2e;
+
+  --text: #263b31;
+
+  --muted: #748078;
+
+  --line: #dce3d8;
+
+  --soft: #e8eee5;
+
+}
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  background: var(--bg);
+
+  color: var(--text);
+
+  font-family: Arial, sans-serif;
+
+  line-height: 1.7;
+
+}
+
+.container {
+
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: auto;
+
+}
+
+header {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 100;
+
+  background: rgba(245,244,236,.96);
+
+  border-bottom: 1px solid var(--line);
+
+  backdrop-filter: blur(12px);
+
+}
+
+nav {
+
+  min-height: 72px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 20px;
+
+}
+
+.logo {
+
+  color: var(--green);
+
+  font-size: 23px;
+
+  font-weight: bold;
+
+}
+
+nav ul {
+
+  display: flex;
+
+  gap: 22px;
+
+  list-style: none;
+
+  flex-wrap: wrap;
+
+}
+
+nav a {
+
+  text-decoration: none;
+
+  color: var(--text);
+
+  font-size: 14px;
+
+}
+
+nav a:hover {
+
+  color: var(--green);
+
+}
+
+.hero {
+
+  padding: 90px 0;
+
+  display: grid;
+
+  grid-template-columns: 1.5fr 1fr;
+
+  align-items: center;
+
+  gap: 50px;
+
+}
+
+.eyebrow {
+
+  color: var(--green);
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+
+  font-size: 12px;
+
+}
+
+h1 {
+
+  font-size: clamp(40px, 7vw, 68px);
+
+  line-height: 1.15;
+
+  margin: 18px 0;
+
+  color: var(--dark);
+
+}
+
+.hero h2 {
+
+  font-size: 21px;
+
+  font-weight: normal;
+
+  margin-bottom: 15px;
+
+}
+
+.hero p {
+
+  color: var(--muted);
+
+}
+
+.buttons {
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: 25px;
+
+  flex-wrap: wrap;
+
+}
+
+.btn {
+
+  padding: 12px 22px;
+
+  border-radius: 7px;
+
+  text-decoration: none;
+
+  background: var(--green);
+
+  color: white;
+
+  display: inline-block;
+
+  border: 1px solid var(--green);
+
+}
+
+.btn.secondary {
+
+  background: transparent;
+
+  color: var(--green);
+
+}
+
+.profile-card {
+
+  background: var(--green);
+
+  color: white;
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  min-height: 300px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+}
+
+.profile-card .initial {
+
+  width: 85px;
+
+  height: 85px;
+
+  border-radius: 50%;
+
+  background: #e6eee3;
+
+  color: var(--green);
+
+  display: grid;
+
+  place-items: center;
+
+  font-size: 35px;
+
+  font-weight: bold;
+
+  margin-bottom: 25px;
+
+}
+
+.profile-card p {
+
+  color: #dce9df;
+
+  margin-top: 10px;
+
+}
+
+section {
+
+  padding: 65px 0;
+
+  border-top: 1px solid var(--line);
+
+}
+
+.section-label {
+
+  color: var(--green);
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+
+  font-weight: bold;
+
+  text-transform: uppercase;
+
+}
+
+.section-title {
+
+  color: var(--dark);
+
+  font-size: 32px;
+
+  margin: 8px 0 28px;
+
+}
+
+.card-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 18px;
+
+}
+
+.card {
+
+  background: var(--card);
+
+  border: 1px solid var(--line);
+
+  border-radius: 13px;
+
+  padding: 25px;
+
+}
+
+.card h3 {
+
+  color: var(--green);
+
+  margin-bottom: 8px;
+
+}
+
+.card p {
+
+  color: var(--muted);
+
+  margin-top: 7px;
+
+}
+
+.tags {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+}
+
+.tag {
+
+  background: var(--soft);
+
+  color: var(--green);
+
+  padding: 8px 15px;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+
+}
+
+.contact-card {
+
+  background: var(--dark);
+
+  color: white;
+
+  padding: 40px;
+
+  border-radius: 18px;
+
+}
+
+.contact-card p {
+
+  color: #dce9df;
+
+  margin: 12px 0;
+
+}
+
+.contact-card a {
+
+  color: white;
+
+}
+
+.extra-links a {
+
+  color: var(--green);
+
+  margin-right: 15px;
+
+  word-break: break-word;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 30px 0;
+
+  color: var(--muted);
+
+  font-size: 13px;
+
+}
+
+[hidden] {
+
+  display: none !important;
+
+}
+
+@media(max-width: 700px) {
+
+  nav {
+
+    padding: 15px 0;
+
+    align-items: flex-start;
+
+    flex-direction: column;
+
+  }
+
+  nav ul {
+
+    gap: 13px;
+
+  }
+
+  .hero {
+
+    grid-template-columns: 1fr;
+
+    padding: 55px 0;
+
+    gap: 30px;
+
+  }
+
+  .card-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .section-title {
+
+    font-size: 27px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="container">
+
+    <nav>
+
+      <div class="logo">SB.</div>
+
+      <ul>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#education">Education</a></li>
+
+        <li><a href="#skills">Skills</a></li>
+
+        <li><a href="#projects">Projects</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+    </nav>
+
+  </div>
+
+</header>
+
+<main class="container">
+
+<section class="hero" id="about">
+
+  <div>
+
+    <div class="eyebrow" id="eyebrow">
+
+      Academic Portfolio
+
+    </div>
+
+    <h1 id="name">Spandhan Basu</h1>
+
+    <h2 id="headline">
+
+      Civil Engineering | GIS | Remote Sensing
+
+    </h2>
+
+    <p id="intro">
+
+      Welcome to my academic portfolio.
+
+    </p>
+
+    <div class="buttons">
+
+      <a href="#projects" class="btn">Explore My Work</a>
+
+      <a href="#contact" class="btn secondary">Contact Me</a>
+
+    </div>
+
+    <p id="location" style="margin-top:20px"></p>
+
+  </div>
+
+  <div class="profile-card">
+
+    <div class="initial">SB</div>
+
+    <h2 id="cardName">Spandhan Basu</h2>
+
+    <p id="designation">Civil Engineering Undergraduate</p>
+
+    <p>Learning · Research · Innovation</p>
+
+  </div>
+
+</section>
+
+<section id="education">
+
+  <div class="section-label">Academic Background</div>
+
+  <h2 class="section-title">Education</h2>
+
+  <div class="card-grid" id="educationList"></div>
+
+</section>
+
+<section id="skills">
+
+  <div class="section-label">Technical Expertise</div>
+
+  <h2 class="section-title">Skills & Tools</h2>
+
+  <div class="tags" id="skillsList"></div>
+
+  <div class="card-grid" id="skillGroupsList"
+
+       style="margin-top:22px"></div>
+
+</section>
+
+<section id="projects">
+
+  <div class="section-label">Research & Experience</div>
+
+  <h2 class="section-title">Projects & Portfolio</h2>
+
+  <div class="card-grid" id="projectsList"></div>
+
+</section>
+
+<section id="languagesSection" hidden>
+
+  <div class="section-label">Communication</div>
+
+  <h2 class="section-title">Languages</h2>
+
+  <div class="card-grid" id="languagesList"></div>
+
+</section>
+
+<section id="coursesSection" hidden>
+
+  <div class="section-label">Continuous Learning</div>
+
+  <h2 class="section-title">Courses & Certifications</h2>
+
+  <div class="card-grid" id="coursesList"></div>
+
+</section>
+
+<section id="engagementSection" hidden>
+
+  <div class="section-label">Beyond Academics</div>
+
+  <h2 class="section-title">Activities & Engagement</h2>
+
+  <div class="card-grid" id="engagementList"></div>
+
+</section>
+
+<section id="contact">
+
+  <div class="contact-card">
+
+    <div class="section-label" style="color:#c9dfce">
+
+      Get In Touch
+
+    </div>
+
+    <h2 style="font-size:32px;margin-top:10px">
+
+      Let's Connect
+
+    </h2>
+
+    <p id="contactText">
+
+      Feel free to connect with me regarding academic,
+
+      research and professional opportunities.
+
+    </p>
+
+    <p>
+
+      Email:
+
+      <a id="emailLink" href="mailto:spandhanbasu@gmail.com">
+
+        spandhanbasu@gmail.com
+
+      </a>
+
+    </p>
+
+    <p id="contactLocation"></p>
+
+    <div class="extra-links" id="profileLinks"></div>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  © <span id="year"></span> Spandhan Basu.
+
+  Academic Portfolio. All Rights Reserved.
+
+</footer>
+
+<script>
+
+function safe(value) {
+
+  return String(value ?? "").replace(/[&<>"']/g, function(c) {
+
+    return {
+
+      "&": "&amp;",
+
+      "<": "&lt;",
+
+      ">": "&gt;",
+
+      '"': "&quot;",
+
+      "'": "&#39;"
+
+    }[c];
+
+  });
+
+}
+
+function first(obj, keys) {
+
+  for (const key of keys) {
+
+    if (obj && obj[key] !== undefined &&
+
+        obj[key] !== null && obj[key] !== "") {
+
+      return obj[key];
+
+    }
+
+  }
+
+  return "";
+
+}
+
+function makeCard(item) {
+
+  if (typeof item === "string") {
+
+    return `<article class="card"><h3>${safe(item)}</h3></article>`;
+
+  }
+
+  const title = first(item, [
+
+    "title", "degree", "name", "role",
+
+    "course", "project", "position"
+
+  ]);
+
+  const subtitle = first(item, [
+
+    "institution", "university", "organization",
+
+    "category", "type"
+
+  ]);
+
+  const period = first(item, [
+
+    "period", "year", "date"
+
+  ]);
+
+  const details = first(item, [
+
+    "details", "description", "summary", "about"
+
+  ]);
+
+  let tags = item && (
+
+    item.skills || item.tools || item.tags
+
+  );
+
+  let tagHTML = "";
+
+  if (Array.isArray(tags)) {
+
+    tagHTML = `<div class="tags" style="margin-top:15px">
+
+      ${tags.map(t => `<span class="tag">${safe(
+
+        typeof t === "string" ? t :
+
+        first(t, ["name", "title", "label"])
+
+      )}</span>`).join("")}
+
+    </div>`;
+
+  }
+
+  return `
+
+    <article class="card">
+
+      <h3>${safe(title || "Portfolio Entry")}</h3>
+
+      ${subtitle ? `<p><strong>${safe(subtitle)}</strong></p>` : ""}
+
+      ${period ? `<p>${safe(period)}</p>` : ""}
+
+      ${details ? `<p>${safe(details)}</p>` : ""}
+
+      ${tagHTML}
+
+    </article>
+
+  `;
+
+}
+
+function renderCards(id, items, sectionId) {
+
+  const target = document.getElementById(id);
+
+  const section = document.getElementById(sectionId);
+
+  if (!Array.isArray(items) || items.length === 0) {
+
+    if (section) section.hidden = true;
+
+    return;
+
+  }
+
+  target.innerHTML = items.map(makeCard).join("");
+
+}
+
+async function loadPortfolio() {
+
+  try {
+
+    const response = await fetch("./content/site.json");
+
+    if (!response.ok) {
+
+      throw new Error("Could not load site.json");
+
+    }
+
+    const data = await response.json();
+
+    const profile = data.profile || {};
+
+    document.title =
+
+      (profile.name || "Spandhan Basu") +
+
+      " | Academic Portfolio";
+
+    document.getElementById("name").textContent =
+
+      profile.name || "Spandhan Basu";
+
+    document.getElementById("cardName").textContent =
+
+      profile.name || "Spandhan Basu";
+
+    document.getElementById("eyebrow").textContent =
+
+      profile.eyebrow || "Academic Portfolio";
+
+    document.getElementById("headline").textContent =
+
+      profile.headline || "Civil Engineering | GIS";
+
+    document.getElementById("intro").textContent =
+
+      profile.intro || "";
+
+    document.getElementById("designation").textContent =
+
+      profile.designation || "Civil Engineering Undergraduate";
+
+    document.getElementById("location").textContent =
+
+      profile.location || "";
+
+    document.getElementById("contactLocation").textContent =
+
+      profile.location || "";
+
+    document.getElementById("contactText").textContent =
+
+      profile.contactText || "Let's connect and collaborate.";
+
+    if (profile.email) {
+
+      const email = document.getElementById("emailLink");
+
+      email.textContent = profile.email;
+
+      email.href = "mailto:" + profile.email;
+
+    }
+
+    // Technical skills
+
+    const skills = Array.isArray(profile.skills)
+
+      ? profile.skills : [];
+
+    document.getElementById("skillsList").innerHTML =
+
+      skills.map(skill =>
+
+        `<span class="tag">${safe(skill)}</span>`
+
+      ).join("");
+
+    // Education
+
+    const education = data.education || [];
+
+    const educationList =
+
+      document.getElementById("educationList");
+
+    if (education.length) {
+
+      educationList.innerHTML =
+
+        education.map(makeCard).join("");
+
+    }
+
+    // Skill groups
+
+    const groups = data.skillGroups || [];
+
+    document.getElementById("skillGroupsList").innerHTML =
+
+      groups.map(makeCard).join("");
+
+    // Projects
+
+    const projects = data.items || [];
+
+    const projectList =
+
+      document.getElementById("projectsList");
+
+    if (projects.length) {
+
+      projectList.innerHTML =
+
+        projects.map(makeCard).join("");
+
+    }
+
+    // Other sections
+
+    renderCards(
+
+      "languagesList", data.languages, "languagesSection"
+
+    );
+
+    renderCards(
+
+      "coursesList", data.courses, "coursesSection"
+
+    );
+
+    renderCards(
+
+      "engagementList", data.engagement, "engagementSection"
+
+    );
+
+    // External profile links
+
+    const links = Array.isArray(profile.links)
+
+      ? profile.links : [];
+
+    document.getElementById("profileLinks").innerHTML =
+
+      links.map(link => {
+
+        const url = typeof link === "string"
+
+          ? link : first(link, ["url", "href"]);
+
+        const label = typeof link === "string"
+
+          ? link : first(link, ["label", "name", "title"]);
+
+        if (!/^https?:\/\//i.test(url)) return "";
+
+        return `<a href="${safe(url)}"
+
+          target="_blank" rel="noopener noreferrer">
+
+          ${safe(label || url)}
+
+        </a>`;
+
+      }).join("");
+
+    document.getElementById("year").textContent =
+
+      new Date().getFullYear();
+
+  } catch (error) {
+
+    console.error(error);
+
+    document.getElementById("intro").textContent =
+
+      "Portfolio data could not be loaded. Please check content/site.json.";
+
+  }
+
+}
+
+loadPortfolio();
+
+</script>
+
+</body>
+
+</html>
