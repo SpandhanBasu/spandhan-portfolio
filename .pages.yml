@@ -146,3 +146,6 @@ content:
 
           - name: file
             type: file
+settings:
+  content:
+    merge: true
