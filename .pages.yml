@@ -143,7 +143,13 @@ content:
 
           - name: cover
             type: image
+          - name: cover
+            type: image
 
-          settings:
+          - name: file
+            type: file
+
+settings:
   content:
     merge: true
+          
